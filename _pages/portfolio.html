@@ -42,7 +42,7 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
       <article class="pf-project{% if project.id == 'mixweaver' %} pf-project-featured{% endif %}{% unless project.image_path and project.image_path != '' %} pf-project-no-image{% endunless %}" id="{{ project.id }}" aria-labelledby="{{ project.id }}-title">
         <div class="pf-project-content">
           <p class="pf-project-category">{{ project.category | escape }}</p>
-          <p class="pf-project-meta"><span>{{ project.period }}</span><span>{{ project.distinction }}</span></p>
+          <p class="pf-project-meta"><span>{{ project.period }}{% if project.location and project.location != '' %} · {{ project.location }}{% endif %}</span><span>{{ project.distinction }}</span></p>
           <h3 id="{{ project.id }}-title">{{ project.title }}</h3>
           <p class="pf-project-subtitle">{{ project.subtitle }}</p>
           <p class="pf-project-summary">{{ project.summary }}</p>
@@ -69,15 +69,6 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
           {% if project.video_url and project.video_url != '' %}
           <div class="pf-media"><video controls preload="none" playsinline aria-label="{{ project.title | escape }} video" src="{% if project.video_url contains '://' %}{{ project.video_url | escape }}{% else %}{{ project.video_url | relative_url | escape }}{% endif %}"></video>{% if project.video_caption %}<p>{{ project.video_caption | escape }}</p>{% endif %}</div>
           {% endif %}
-          <details class="pf-details">
-            <summary>Project notes &amp; credits <span aria-hidden="true">+</span></summary>
-            <dl>
-              <dt>When &amp; where</dt><dd>{{ project.period }}{% if project.location and project.location != '' %} · {{ project.location }}{% endif %}</dd>
-              {% if project.methods and project.methods != '' %}<dt>Methods &amp; process</dt><dd>{{ project.methods }}</dd>{% endif %}
-              <dt>Context</dt><dd>{{ project.context }}</dd>
-              <dt>Collaborators &amp; credits</dt><dd>{{ project.collaborators }}</dd>
-            </dl>
-          </details>
         </div>
       </article>
       {% endfor %}
@@ -86,4 +77,3 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
   {% endfor %}
 
 </main>
-<script src="{{ '/assets/js/portfolio.js' | relative_url }}" defer></script>
