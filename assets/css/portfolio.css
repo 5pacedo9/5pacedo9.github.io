@@ -47,8 +47,6 @@ html[data-theme="dark"] .portfolio-page {
 .pf-work { margin-top: 52px; }
 .pf-section-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
 .portfolio-page .pf-section-heading h2 { border: 0; padding: 0; font-size: 2rem; font-weight: 600; letter-spacing: -.5px; }
-.pf-section-number { font-size: 1.25rem; font-weight: 400; color: var(--pf-accent); margin-right: 17px; letter-spacing: 1px; vertical-align: middle; }
-.pf-small { font-size: 1.25rem; color: var(--pf-muted); }
 .pf-project { display: block; padding: 40px 0; border-bottom: 1px solid var(--pf-line); }
 .pf-project-content, .pf-project-figure { min-width: 0; }
 .pf-project-content { max-width: 960px; }
@@ -101,8 +99,6 @@ html[data-theme="dark"] .portfolio-page {
   .pf-work { margin-top: 35px; }
   .pf-section-heading { gap: 12px; align-items: baseline; }
   .portfolio-page .pf-section-heading h2 { font-size: 1.875rem; }
-  .pf-section-number { font-size: 1.125rem; margin-right: 9px; }
-  .pf-small { font-size: 1.125rem; }
   .pf-project { padding: 28px 0 32px; }
   .pf-visual { aspect-ratio: 1.55; padding: 18px 20px; }
   .pf-visual img { max-height: 82%; }

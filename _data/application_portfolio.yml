@@ -3,6 +3,7 @@
 intro: "I’m Xuran Zhou, a computer science M.S. student at UC San Diego. My work connects music information retrieval, automatic DJ systems, and electronic music performance."
 projects:
   - id: mixweaver
+    section: projects
     number: "01"
     title: MixWeaver
     subtitle: Stem-aware automatic DJ transition generation
@@ -31,6 +32,7 @@ projects:
     video_caption: ""
 
   - id: dj-system
+    section: projects
     number: "02"
     title: From a music library to a DJ set
     subtitle: Intelligent DJ Set Generation System
@@ -55,9 +57,10 @@ projects:
     video_url: ""
 
   - id: live-dj
+    section: performance
     number: "03"
-    title: Performance
-    subtitle: IMF Festival 2025 Summer — DJ performance
+    title: IMF Festival 2025 Summer
+    subtitle: DJ performance
     category: Creative practice / Performance
     period: Summer 2025
     location: ""
