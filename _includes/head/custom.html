@@ -17,6 +17,6 @@
 <!-- end custom head snippets -->
 
 {% if page.portfolio_page %}
-<link rel="stylesheet" href="{{ "/assets/css/portfolio.css" | relative_url }}">
+<link rel="stylesheet" href="{{ "/assets/css/portfolio.css" | relative_url }}?v={{ site.time | date: '%s' }}">
 {% if page.portfolio_template %}<meta name="robots" content="noindex, nofollow">{% endif %}
 {% endif %}
