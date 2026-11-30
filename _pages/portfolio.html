@@ -28,9 +28,9 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
     </aside>
   </header>
 
-  {% assign section_titles = "Projects,Performance" | split: "," %}
+  {% assign section_titles = "Projects,Performance,DJ Sets" | split: "," %}
   {% for section_title in section_titles %}
-  {% assign section_key = section_title | downcase %}
+  {% assign section_key = section_title | downcase | replace: " ", "-" %}
   {% assign section_projects = portfolio.projects | where: "section", section_key %}
   <section id="{{ section_key }}" class="pf-work" aria-labelledby="{{ section_key }}-title">
     <div class="pf-section-heading">
@@ -41,13 +41,13 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
       {% for project in section_projects %}
       <article class="pf-project{% if project.id == 'mixweaver' %} pf-project-featured{% endif %}{% unless project.image_path and project.image_path != '' %} pf-project-no-image{% endunless %}" id="{{ project.id }}" aria-labelledby="{{ project.id }}-title">
         <div class="pf-project-content">
-          <p class="pf-project-category">{{ project.category | escape }}</p>
+          {% if project.category and project.category != '' %}<p class="pf-project-category">{{ project.category | escape }}</p>{% endif %}
           {% if project.period != blank or project.location != blank or project.distinction != blank %}
           <p class="pf-project-meta"><span>{{ project.period }}{% if project.location and project.location != '' %} · {{ project.location }}{% endif %}</span><span>{{ project.distinction }}</span></p>
           {% endif %}
           <h3 id="{{ project.id }}-title">{{ project.title }}</h3>
           {% if project.subtitle and project.subtitle != '' %}<p class="pf-project-subtitle">{{ project.subtitle }}</p>{% endif %}
-          <p class="pf-project-summary">{{ project.summary }}</p>
+          {% if project.summary and project.summary != '' %}<p class="pf-project-summary">{{ project.summary }}</p>{% endif %}
           {% if project.image_path and project.image_path != '' %}
           <figure class="pf-project-figure">
             <div class="pf-visual pf-source-visual">
@@ -55,7 +55,7 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
             </div>
           </figure>
           {% endif %}
-          <ul class="pf-tags" aria-label="Topics">{% for tag in project.tags %}<li>{{ tag }}</li>{% endfor %}</ul>
+          {% if project.tags.size > 0 %}<ul class="pf-tags" aria-label="Topics">{% for tag in project.tags %}<li>{{ tag }}</li>{% endfor %}</ul>{% endif %}
           <div class="pf-materials" aria-label="Project materials">
             {% for material in project.materials %}
               {% if material.url and material.url != '' %}
