@@ -123,3 +123,5 @@ html[data-theme="dark"] .portfolio-page {
 
 #performance .pf-materials { flex-direction: column; align-items: flex-start; gap: 14px; }
 #performance .pf-materials a { max-width: 100%; }
+
+.portfolio-page #dj-sets .pf-project h3 { font-size: 1.5rem; }
