@@ -11,7 +11,6 @@ projects:
     location: University of California, San Diego
     distinction: ISMIR 2026 · Accepted
     summary: "How can an automatic DJ make transitions that are both musically coherent and controllable? MixWeaver treats track-to-track mixing as a constrained discrete optimization problem over stem-level gain curves."
-    contribution: "I formulated the optimization problem and combined musical analysis, stem-specific transition candidates, and genetic-algorithm search."
     methods: "Beat, tempo, key, and structure analysis; stem-level gain curves; discrete optimization; genetic-algorithm search."
     context: "Research advised by Prof. Julian McAuley. The work was accepted to ISMIR 2026."
     collaborators: "Xuran Zhou, Xunyi Jiang, Churan Zhi, Junda Wu, and Julian McAuley."
@@ -40,7 +39,6 @@ projects:
     location: Nanjing University of Posts and Telecommunications
     distinction: System development
     summary: "A DJ-set generation and music-library management system that builds playlists from user requirements and learned track attributes, bringing music analysis into the set-planning workflow."
-    contribution: "I developed the system, connecting a PyQt interface and SQLite music database with audio-analysis models and graph-based track relationships."
     methods: "Python, PyQt, SQLite, Essentia / TensorFlow models, and graph-based track relationships."
     context: "Developed under the supervision of Prof. Lijie Xu."
     collaborators: "Advisor: Prof. Lijie Xu."
@@ -65,7 +63,6 @@ projects:
     location: ""
     distinction: Live DJ performance
     summary: "My experience performing electronic music shapes the questions I ask about automatic DJ systems. This selected festival recording connects that research interest with live musical practice."
-    contribution: "DJ performance."
     methods: ""
     context: "Performance at IMF Electronic Music Festival."
     collaborators: "Performer: Xuran Zhou."
@@ -77,18 +74,3 @@ projects:
         url: https://www.bilibili.com/video/BV1KEEXzdEWe/
     audio_url: ""
     video_url: ""
-
-
-publications:
-  - number: "01"
-    type: Conference paper
-    title: "MixWeaver: Stem-Aware Automatic DJ Transition Generation via Structured Discrete Optimization"
-    note: "Xuran Zhou, Xunyi Jiang, Churan Zhi, Junda Wu, and Julian McAuley · ISMIR 2026 · Accepted"
-    url: "https://drive.google.com/file/d/1AaciRYgY_9G7UyVaKr_Uq5cZ4sxyxWHH/edit"
-    link_label: Paper
-  - number: "02"
-    type: "CausalBridge · Preprint"
-    title: "How Causality Bridges the Semantic Gap"
-    note: "Shuhao Zhang, Xuran Zhou, Han Guo, Pengtao Xie, and Yujia Zheng · arXiv:2610.02594 · 2026"
-    url: "https://arxiv.org/abs/2610.02594"
-    link_label: arXiv
