@@ -52,7 +52,7 @@ projects:
     image_height: 909
     materials:
       - label: Code
-        url: ""
+        url: "https://github.com/5pacedo9/DJ-Set-Generation"
     audio_url: ""
     video_url: ""
 
