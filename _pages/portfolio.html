@@ -42,9 +42,11 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
       <article class="pf-project{% if project.id == 'mixweaver' %} pf-project-featured{% endif %}{% unless project.image_path and project.image_path != '' %} pf-project-no-image{% endunless %}" id="{{ project.id }}" aria-labelledby="{{ project.id }}-title">
         <div class="pf-project-content">
           <p class="pf-project-category">{{ project.category | escape }}</p>
+          {% if project.period != blank or project.location != blank or project.distinction != blank %}
           <p class="pf-project-meta"><span>{{ project.period }}{% if project.location and project.location != '' %} · {{ project.location }}{% endif %}</span><span>{{ project.distinction }}</span></p>
+          {% endif %}
           <h3 id="{{ project.id }}-title">{{ project.title }}</h3>
-          <p class="pf-project-subtitle">{{ project.subtitle }}</p>
+          {% if project.subtitle and project.subtitle != '' %}<p class="pf-project-subtitle">{{ project.subtitle }}</p>{% endif %}
           <p class="pf-project-summary">{{ project.summary }}</p>
           {% if project.image_path and project.image_path != '' %}
           <figure class="pf-project-figure">

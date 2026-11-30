@@ -51,17 +51,23 @@ projects:
   - id: live-dj
     section: performance
     number: "03"
-    title: IMF Festival 2025 Summer
-    subtitle: DJ performance
+    title: DJ performances
+    subtitle: ""
     category: Creative practice / Performance
-    period: Summer 2025
+    period: ""
     location: ""
-    distinction: Live DJ performance
-    summary: "My experience performing electronic music shapes the questions I ask about automatic DJ systems. This selected festival recording connects that research interest with live musical practice."
+    distinction: ""
+    summary: "My experience performing electronic music shapes the questions I ask about automatic DJ systems. These recordings connect that research interest with live musical practice."
     tags: [DJ performance, Electronic music, Creative practice]
     image_path: ""
     materials:
-      - label: Watch performance ↗
-        url: https://www.bilibili.com/video/BV1KEEXzdEWe/
+      - label: "Infinity Music Festival — 2025 Summer"
+        url: "https://youtu.be/qblLB1C7zn4"
+      - label: "Xiangqi Speed & EDM Party"
+        url: "https://youtu.be/oFCExGBoI8I"
+      - label: "Heya Nanking Seventh Anniversary Party"
+        url: "https://youtu.be/Hflds_YJYVI"
+      - label: "IMF 2025 Summer Replay"
+        url: "https://youtu.be/TiYUkUCxZlQ"
     audio_url: ""
     video_url: ""
