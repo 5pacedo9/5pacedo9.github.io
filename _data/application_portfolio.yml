@@ -110,6 +110,8 @@ projects:
       - label: "Infinity Music Festival — 2025 Summer"
         url: "https://youtu.be/qblLB1C7zn4"
         description: "May 16–17, 2025 · Infinity Club, Southeast University"
+        recommended_excerpt: true
+        viewing_focus: "Watch how I use the decks and mixer to manage transitions during the live set."
       - label: "Xiangqi Speed & EDM Party"
         url: "https://youtu.be/oFCExGBoI8I"
         description: "July 11, 2025 · Heya Nanking and Pioneer DJ/AlphaTheta"
