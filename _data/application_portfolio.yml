@@ -29,7 +29,7 @@ projects:
       - label: Objective evaluation
         text: "Across 2,000+ transition pairs, the full system outperformed candidate-space and scoring ablations under the proposed objective."
       - label: Listening study
-        text: "In a blinded A/B study with 23 listeners and 10 transition pairs, MixWeaver was preferred over Mosaikbox in 69.1% of judgments."
+        text: "In a blinded A/B study with 23 listeners and 10 transition pairs, MixWeaver was preferred over the baseline in 69.1% of judgments."
     tags: [Music information retrieval, Optimization, Audio]
     image_path: /images/portfolio/mixweaver-paper-fig1.png
     image_alt: "MixWeaver pipeline showing track analysis, alignment, stem preparation, and genetic optimization."
