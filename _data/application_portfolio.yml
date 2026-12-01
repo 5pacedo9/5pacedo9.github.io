@@ -119,6 +119,8 @@ projects:
       - label: "IMF 2025 Summer — Livestream Replay"
         url: "https://youtu.be/TiYUkUCxZlQ"
         description: "May 16–17, 2025 · Infinity Club, Southeast University"
+        recommended_excerpt: true
+        viewing_focus: "Watch how I coordinate live mixing with the MC’s vocal performance."
     audio_url: ""
     video_url: ""
 

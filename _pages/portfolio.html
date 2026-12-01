@@ -106,6 +106,7 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
               <a href="{% if material.url contains '://' %}{{ material.url | escape }}{% else %}{{ material.url | relative_url | escape }}{% endif %}"{% if material.url contains '://' %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ material.label | escape }}</a>
               {% if material.description and material.description != '' %}
                 <p class="pf-material-description">{{ material.description | escape }}</p>
+                {% if material.recommended_excerpt %}<p class="pf-material-description pf-material-recommendation"><strong>Recommended excerpt</strong><br>{{ material.viewing_focus | escape }}</p>{% endif %}
               </div>
               {% endif %}
               {% elsif page.portfolio_template %}
