@@ -41,7 +41,11 @@ projects:
       image_alt: "Case study showing track A's vocals and drums fading out, with track B's vocals entering earlier and drums entering later."
       image_width: 1580
       image_height: 666
-      caption: "In this example, MixWeaver brings in track B’s vocals before its drums, using stem-specific gain curves to coordinate the transition."
+      caption: >-
+        The plots show a transition from outgoing track A (top) to incoming track B (bottom), with vocals on the left and drums on the right.
+        Gray curves show each stem’s original signal level (RMS), blue curves show the gain used to adjust its volume, and red curves show the level after that gain is applied.
+        B’s vocals enter early as A’s vocals fade, while A’s drums continue until the later drum handover.
+        This illustrates how MixWeaver gives vocals and drums different transition timings while optimizing them together for a coherent mix.
     materials:
       - label: Paper
         url: "https://drive.google.com/file/d/1AaciRYgY_9G7UyVaKr_Uq5cZ4sxyxWHH/view"
