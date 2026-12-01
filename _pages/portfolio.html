@@ -89,7 +89,12 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
           <div class="pf-materials" aria-label="Project materials">
             {% for material in project.materials %}
               {% if material.url and material.url != '' %}
+              {% if material.description and material.description != '' %}<div class="pf-material-entry">{% endif %}
               <a href="{% if material.url contains '://' %}{{ material.url | escape }}{% else %}{{ material.url | relative_url | escape }}{% endif %}"{% if material.url contains '://' %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ material.label | escape }}</a>
+              {% if material.description and material.description != '' %}
+                <p class="pf-material-description">{{ material.description | escape }}</p>
+              </div>
+              {% endif %}
               {% elsif page.portfolio_template %}
               <span class="pf-pending">{{ material.label }} <small>To add</small></span>
               {% endif %}

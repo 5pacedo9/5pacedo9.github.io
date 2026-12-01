@@ -130,8 +130,10 @@ html[data-theme="dark"] .portfolio-page {
 
 .pf-work > .pf-section-heading { padding-bottom: 20px; border-bottom: 1px solid var(--pf-line); }
 
-#performance .pf-materials { flex-direction: column; align-items: flex-start; gap: 14px; }
+#performance .pf-materials { flex-direction: column; align-items: flex-start; gap: 24px; }
 #performance .pf-materials a { max-width: 100%; }
+.pf-material-entry { width: 100%; min-width: 0; }
+.portfolio-page .pf-material-description { margin-top: 6px; color: var(--pf-muted); font-size: 1.25rem; line-height: 1.65; }
 
 .portfolio-page #dj-sets .pf-project h3 { font-size: 1.5rem; }
 
