@@ -30,14 +30,14 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
       </div>
       <aside class="pf-identity" aria-label="About the author">
         <p class="pf-name">Xuran Zhou <span lang="zh">周煦然</span></p>
-        <p>University of California, San Diego<br>M.S. · Computer Science &amp; Engineering</p>
+        <p>University of California, San Diego<br>M.S. · Computer Science</p>
       </aside>
     </div>
   </header>
 
-  {% assign section_titles = "Projects,Performance,DJ Sets" | split: "," %}
-  {% for section_title in section_titles %}
-  {% assign section_key = section_title | downcase | replace: " ", "-" %}
+  {% for section in portfolio.sections %}
+  {% assign section_key = section.id %}
+  {% assign section_title = section.title %}
   {% assign section_projects = portfolio.projects | where: "section", section_key %}
   <section id="{{ section_key }}" class="pf-work" aria-labelledby="{{ section_key }}-title">
     <div class="pf-section-heading">
@@ -46,13 +46,13 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
 
     <div id="portfolio-{{ section_key }}">
       {% for project in section_projects %}
-      <article class="pf-project{% if project.id == 'mixweaver' %} pf-project-featured{% endif %}{% unless project.image_path and project.image_path != '' %}{% unless project.photos.size > 0 %} pf-project-no-image{% endunless %}{% endunless %}" id="{{ project.id }}" aria-labelledby="{{ project.id }}-title">
+      <article class="pf-project{% if project.id == 'mixweaver' %} pf-project-featured{% endif %}{% unless project.image_path and project.image_path != '' %}{% unless project.photos.size > 0 %} pf-project-no-image{% endunless %}{% endunless %}" id="{{ project.id }}" aria-labelledby="{% if project.title == section_title %}{{ section_key }}{% else %}{{ project.id }}{% endif %}-title">
         <div class="pf-project-content">
           {% if project.category and project.category != '' %}<p class="pf-project-category">{{ project.category | escape }}</p>{% endif %}
           {% if project.period != blank or project.location != blank or project.distinction != blank %}
           <p class="pf-project-meta"><span>{{ project.period }}{% if project.location and project.location != '' %} · {{ project.location }}{% endif %}</span><span>{{ project.distinction }}</span></p>
           {% endif %}
-          <h3 id="{{ project.id }}-title">{{ project.title }}</h3>
+          {% unless project.title == section_title %}<h3 id="{{ project.id }}-title">{{ project.title }}</h3>{% endunless %}
           {% if project.subtitle and project.subtitle != '' %}<p class="pf-project-subtitle">{{ project.subtitle }}</p>{% endif %}
           {% if project.summary and project.summary != '' %}<p class="pf-project-summary">{{ project.summary }}</p>{% endif %}
           {% if project.photos.size > 0 %}

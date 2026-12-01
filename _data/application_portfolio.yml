@@ -1,6 +1,13 @@
 # Edit project text, credits and media here. Empty URLs render as plain "To add" text.
 # The summaries below come from _pages/about.md. Confirm all credits before submission.
 intro: "I’m Xuran Zhou, a computer science M.S. student at UC San Diego. My work connects music information retrieval, automatic DJ systems, and electronic music performance."
+sections:
+  - id: projects
+    title: Projects
+  - id: performance
+    title: DJ Performances
+  - id: dj-sets
+    title: DJ Sets
 hero_photos:
   - path: /images/portfolio/dj-performance-closeup.jpg
     alt: "DJ operating a mixing console during a live performance"
@@ -42,7 +49,7 @@ projects:
     location: Nanjing University of Posts and Telecommunications
     distinction: System development
     summary: "A DJ-set generation and music-library management system that builds playlists from user requirements and learned track attributes, bringing music analysis into the set-planning workflow."
-    tags: [Music software, Audio analysis, Python]
+    tags: [Music software, Audio analysis]
     image_path: /images/portfolio/dj-system-thesis-fig5-11.png
     image_alt: "Software interface showing the music library, analysis controls, and Generate DJ Set button."
     image_width: 1145
@@ -56,9 +63,8 @@ projects:
   - id: live-dj
     section: performance
     number: "03"
-    title: DJ performances
+    title: DJ Performances
     subtitle: ""
-    category: Creative practice / Performance
     period: ""
     location: ""
     distinction: ""
