@@ -71,8 +71,11 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
           {% if project.image_path and project.image_path != '' %}
           <figure class="pf-project-figure">
             <div class="pf-visual pf-source-visual">
+              {% if project.image_fullsize %}<a class="pf-figure-link" href="{{ project.image_path | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View full-size image: {{ project.title | escape }}">{% endif %}
               <img src="{{ project.image_path | relative_url }}" alt="{{ project.image_alt | escape }}" width="{{ project.image_width }}" height="{{ project.image_height }}" {% unless project.id == 'mixweaver' %}loading="lazy"{% endunless %}>
+              {% if project.image_fullsize %}</a>{% endif %}
             </div>
+            {% if project.image_caption and project.image_caption != '' %}<figcaption>{{ project.image_caption | escape }}</figcaption>{% endif %}
           </figure>
           {% endif %}
           {% if project.results.size > 0 %}

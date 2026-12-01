@@ -124,7 +124,8 @@ html[data-theme="dark"] .portfolio-page {
 /* Show sourced figures in full, with their original colors and aspect ratios. */
 .pf-project .pf-source-visual { display: block; aspect-ratio: auto; padding: 0; background: #fff; border: 1px solid var(--pf-line); }
 .pf-project .pf-source-visual img { display: block; width: 100%; height: auto; max-height: none; margin: 0; }
-.pf-project-figure figcaption { font-size: 1.25rem; line-height: 1.6; }
+.pf-project-figure figcaption { font-family: inherit; font-size: 1.25rem; line-height: 1.6; }
+.pf-figure-link { display: block; cursor: zoom-in; }
 .pf-project-category { color: var(--pf-muted); font-size: 1.25rem; margin-bottom: 12px !important; }
 .pf-project-no-image .pf-project-content { max-width: 760px; }
 
