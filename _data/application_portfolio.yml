@@ -24,6 +24,14 @@ projects:
     location: University of California, San Diego
     distinction: ISMIR 2026 · Accepted
     summary: "How can an automatic DJ make transitions that are both musically coherent and controllable? MixWeaver treats track-to-track mixing as a constrained discrete optimization problem over stem-level gain curves."
+    contribution: "I formulated the optimization problem and combined musical analysis, stem-specific transition candidates, and genetic-algorithm search."
+    results:
+      - label: Objective evaluation
+        text: "Evaluated on over 2,000 same-genre transition pairs. The full candidate space achieved the highest objective score on 87.5% of pairs (ties split), compared with 8.4% for basic crossfades and 4.1% for a fixed transition window."
+      - label: Listening study
+        text: "In a blinded A/B test with 23 listeners and 10 transition pairs, MixWeaver was preferred over Mosaikbox in 69.1% of 230 judgments, rising to 79.3% among experienced DJs."
+      - label: Perceptual ratings
+        text: "Among 15 listeners who also rated transition quality, MixWeaver received a mean overall score of 3.43/5, compared with 2.64/5 for Mosaikbox. It scored significantly higher on five of six criteria; loudness continuity showed no significant difference."
     tags: [Music information retrieval, Optimization, Audio]
     image_path: /images/portfolio/mixweaver-paper-fig1.png
     image_alt: "MixWeaver pipeline showing track analysis, alignment, stem preparation, and genetic optimization."
@@ -49,6 +57,7 @@ projects:
     location: Nanjing University of Posts and Telecommunications
     distinction: System development
     summary: "A DJ-set generation and music-library management system that builds playlists from user requirements and learned track attributes, bringing music analysis into the set-planning workflow."
+    contribution: "I developed the system, connecting a PyQt interface and SQLite music database with audio-analysis models and graph-based track relationships."
     tags: [Music software, Audio analysis]
     image_path: /images/portfolio/dj-system-thesis-fig5-11.png
     image_alt: "Software interface showing the music library, analysis controls, and Generate DJ Set button."

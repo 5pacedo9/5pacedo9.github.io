@@ -71,6 +71,12 @@ html[data-theme="dark"] .portfolio-page {
 .portfolio-page .pf-project-featured h3 { font-size: 2.5rem; letter-spacing: -1px; }
 .pf-project-subtitle { font-size: 1.25rem; color: var(--pf-muted); }
 .portfolio-page .pf-project-summary { font-size: 1.25rem; line-height: 1.85; margin-top: 18px; }
+.portfolio-page .pf-contribution, .portfolio-page .pf-results { margin-top: 24px; }
+.portfolio-page .pf-contribution h4, .portfolio-page .pf-results h4 { margin-bottom: 8px; color: var(--pf-ink); font-size: 1.375rem; line-height: 1.4; font-weight: 600; }
+.pf-contribution p, .pf-results li { font-size: 1.25rem; line-height: 1.85; }
+.portfolio-page .pf-results ul { padding-left: 1.25em; }
+.pf-results li { margin: 0 0 12px; }
+.pf-results li:last-child { margin-bottom: 0; }
 .portfolio-page .pf-tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 7px; margin-top: 17px; }
 .pf-tags li { border: 1px solid var(--pf-line); border-radius: 2px; padding: 3px 7px; font-size: 1.125rem; color: var(--pf-muted); line-height: 1.5; margin: 0; }
 .pf-materials { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 21px; margin-top: 20px; font-size: 1.25rem; }

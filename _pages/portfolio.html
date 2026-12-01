@@ -55,6 +55,12 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
           {% unless project.title == section_title %}<h3 id="{{ project.id }}-title">{{ project.title }}</h3>{% endunless %}
           {% if project.subtitle and project.subtitle != '' %}<p class="pf-project-subtitle">{{ project.subtitle }}</p>{% endif %}
           {% if project.summary and project.summary != '' %}<p class="pf-project-summary">{{ project.summary }}</p>{% endif %}
+          {% if project.contribution and project.contribution != '' %}
+          <div class="pf-contribution">
+            <h4>My contribution</h4>
+            <p>{{ project.contribution | escape }}</p>
+          </div>
+          {% endif %}
           {% if project.photos.size > 0 %}
           <div class="pf-performance-photos">
             {% for photo in project.photos %}
@@ -68,6 +74,16 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
               <img src="{{ project.image_path | relative_url }}" alt="{{ project.image_alt | escape }}" width="{{ project.image_width }}" height="{{ project.image_height }}" {% unless project.id == 'mixweaver' %}loading="lazy"{% endunless %}>
             </div>
           </figure>
+          {% endif %}
+          {% if project.results.size > 0 %}
+          <div class="pf-results">
+            <h4>Experimental results</h4>
+            <ul>
+              {% for result in project.results %}
+              <li><strong>{{ result.label | escape }}.</strong> {{ result.text | escape }}</li>
+              {% endfor %}
+            </ul>
+          </div>
           {% endif %}
           {% if project.tags.size > 0 %}<ul class="pf-tags" aria-label="Topics">{% for tag in project.tags %}<li>{{ tag }}</li>{% endfor %}</ul>{% endif %}
           <div class="pf-materials" aria-label="Project materials">
