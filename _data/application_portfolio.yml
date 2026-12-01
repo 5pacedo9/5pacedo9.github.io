@@ -24,7 +24,7 @@ projects:
     location: University of California, San Diego
     distinction: ISMIR 2026 · Accepted
     summary: "How can an automatic DJ make transitions that are both musically coherent and controllable? MixWeaver treats track-to-track mixing as a constrained discrete optimization problem over stem-level gain curves."
-    contribution: "I formulated the optimization problem and combined musical analysis, stem-specific transition candidates, and genetic-algorithm search."
+    contribution: "I formulated the optimization problem, designed the stem-aware candidate space and scoring objective, and implemented the complete MixWeaver pipeline. I also designed and conducted the objective experiments and the subjective listening study."
     results:
       - label: Objective evaluation
         text: "Across 2,000+ transition pairs, the full system outperformed candidate-space and scoring ablations under the proposed objective."
