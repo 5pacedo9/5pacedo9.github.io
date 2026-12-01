@@ -86,6 +86,16 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
               <li><strong>{{ result.label | escape }}.</strong> {{ result.text | escape }}</li>
               {% endfor %}
             </ul>
+            {% if project.case_study.image_path and project.case_study.image_path != '' %}
+            <figure class="pf-project-figure pf-case-study">
+              <div class="pf-visual pf-source-visual">
+                <a class="pf-figure-link" href="{{ project.case_study.image_path | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View full-size case study: {{ project.title | escape }}">
+                  <img src="{{ project.case_study.image_path | relative_url }}" alt="{{ project.case_study.image_alt | escape }}" width="{{ project.case_study.image_width }}" height="{{ project.case_study.image_height }}" loading="lazy">
+                </a>
+              </div>
+              <figcaption>{{ project.case_study.caption | escape }}</figcaption>
+            </figure>
+            {% endif %}
           </div>
           {% endif %}
           {% if project.tags.size > 0 %}<ul class="pf-tags" aria-label="Topics">{% for tag in project.tags %}<li>{{ tag }}</li>{% endfor %}</ul>{% endif %}

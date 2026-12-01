@@ -31,12 +31,17 @@ projects:
       - label: Listening study
         text: "In a blinded A/B study with 23 listeners and 10 transition pairs, MixWeaver was preferred over the baseline in 69.1% of judgments."
     tags: [Music information retrieval, Optimization, Audio]
-    image_path: /images/portfolio/mixweaver-case-study.png
-    image_alt: "Case study showing track A's vocals and drums fading out, with track B's vocals entering earlier and drums entering later."
-    image_width: 1580
-    image_height: 666
+    image_path: /images/portfolio/mixweaver-paper-fig1.png
+    image_alt: "MixWeaver pipeline showing track analysis, alignment, stem preparation, and genetic optimization."
+    image_width: 1664
+    image_height: 813
     image_fullsize: true
-    image_caption: "In this example, MixWeaver brings in track B’s vocals before its drums, using stem-specific gain curves to coordinate the transition."
+    case_study:
+      image_path: /images/portfolio/mixweaver-case-study.png
+      image_alt: "Case study showing track A's vocals and drums fading out, with track B's vocals entering earlier and drums entering later."
+      image_width: 1580
+      image_height: 666
+      caption: "In this example, MixWeaver brings in track B’s vocals before its drums, using stem-specific gain curves to coordinate the transition."
     materials:
       - label: Paper
         url: "https://drive.google.com/file/d/1AaciRYgY_9G7UyVaKr_Uq5cZ4sxyxWHH/view"
