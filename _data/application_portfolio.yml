@@ -1,6 +1,15 @@
 # Edit project text, credits and media here. Empty URLs render as plain "To add" text.
 # The summaries below come from _pages/about.md. Confirm all credits before submission.
 intro: "I’m Xuran Zhou, a computer science M.S. student at UC San Diego. My work connects music information retrieval, automatic DJ systems, and electronic music performance."
+hero_photos:
+  - path: /images/portfolio/dj-silhouette-color.jpg
+    alt: "Two performers silhouetted against a colorful stage projection"
+    width: 1514
+    height: 1080
+  - path: /images/portfolio/dj-silhouette-monochrome.jpg
+    alt: "Two performers silhouetted against a monochrome stage projection"
+    width: 1300
+    height: 868
 projects:
   - id: mixweaver
     section: projects

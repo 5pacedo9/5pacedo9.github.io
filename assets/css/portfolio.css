@@ -33,7 +33,10 @@ html[data-theme="dark"] .portfolio-page {
 .pf-topline a { color: var(--pf-muted); }
 .pf-topline a > span:first-child { display: inline-block; margin: 0 12px; color: var(--pf-muted); }
 .pf-current { color: var(--pf-ink); }
-.pf-hero { display: grid; grid-template-columns: minmax(0, 1fr) 285px; align-items: end; gap: 80px; padding: 58px 0 50px; }
+.pf-hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: start; gap: 52px; padding: 58px 0 50px; }
+.pf-hero-side { display: flex; flex-direction: column; justify-content: space-between; align-self: stretch; min-width: 0; gap: 32px; }
+.pf-hero-photos { display: grid; grid-template-columns: minmax(0, 1.402fr) minmax(0, 1.498fr); gap: 14px; align-items: start; }
+.pf-hero-photos img { display: block; width: 100%; height: auto; border-radius: 3px; }
 .pf-eyebrow { font-size: 1.125rem; line-height: 1.5; letter-spacing: 1.7px; text-transform: uppercase; font-weight: 700; color: var(--pf-muted); }
 .portfolio-page h1 { margin: 19px 0 23px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.875rem, 5.2vw, 4.25rem); line-height: 1.04; letter-spacing: -2.5px; font-weight: 400; }
 .portfolio-page h1 em { color: var(--pf-accent); font-weight: 400; }
@@ -79,7 +82,7 @@ html[data-theme="dark"] .portfolio-page {
 @media (min-width: 1450px) { #main.portfolio-page { padding-top: 34px; } .pf-hero { padding: 70px 0 58px; } }
 @media (max-width: 1023px) {
   #main.portfolio-page { padding-left: 28px; padding-right: 28px; }
-  .pf-hero { grid-template-columns: minmax(0, 1fr) 220px; gap: 35px; }
+  .pf-hero { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 35px; }
   .pf-identity { padding-left: 20px; }
 }
 @media (max-width: 760px) {

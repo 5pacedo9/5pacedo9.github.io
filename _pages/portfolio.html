@@ -22,10 +22,17 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
         <a class="pf-primary" href="#projects">Projects</a>
       </div>
     </div>
-    <aside class="pf-identity" aria-label="About the author">
-      <p class="pf-name">Xuran Zhou <span lang="zh">周煦然</span></p>
-      <p>University of California, San Diego<br>M.S. · Computer Science &amp; Engineering</p>
-    </aside>
+    <div class="pf-hero-side">
+      <div class="pf-hero-photos">
+        {% for photo in portfolio.hero_photos %}
+        <img src="{{ photo.path | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" decoding="async">
+        {% endfor %}
+      </div>
+      <aside class="pf-identity" aria-label="About the author">
+        <p class="pf-name">Xuran Zhou <span lang="zh">周煦然</span></p>
+        <p>University of California, San Diego<br>M.S. · Computer Science &amp; Engineering</p>
+      </aside>
+    </div>
   </header>
 
   {% assign section_titles = "Projects,Performance,DJ Sets" | split: "," %}
