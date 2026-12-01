@@ -60,6 +60,15 @@ projects:
     summary: "My experience performing electronic music shapes the questions I ask about automatic DJ systems. These recordings connect that research interest with live musical practice."
     tags: [DJ performance, Electronic music, Creative practice]
     image_path: ""
+    photos:
+      - path: /images/portfolio/dj-performance-closeup.jpg
+        alt: "DJ operating a mixing console during a live performance"
+        width: 2016
+        height: 2016
+      - path: /images/portfolio/dj-performance-stage.jpg
+        alt: "DJ performing behind decks in front of a large stage screen"
+        width: 1920
+        height: 1280
     materials:
       - label: "Infinity Music Festival — 2025 Summer"
         url: "https://youtu.be/qblLB1C7zn4"

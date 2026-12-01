@@ -125,3 +125,9 @@ html[data-theme="dark"] .portfolio-page {
 #performance .pf-materials a { max-width: 100%; }
 
 .portfolio-page #dj-sets .pf-project h3 { font-size: 1.5rem; }
+
+.portfolio-page .pf-performance-photos { display: grid; grid-template-columns: 2fr 3fr; gap: 20px; align-items: start; margin: 24px 0; }
+.pf-performance-photos img { display: block; width: 100%; height: auto; border-radius: 3px; }
+@media (max-width: 760px) {
+  .portfolio-page .pf-performance-photos { grid-template-columns: 1fr; gap: 16px; }
+}

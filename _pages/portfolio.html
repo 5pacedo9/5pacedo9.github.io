@@ -39,7 +39,7 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
 
     <div id="portfolio-{{ section_key }}">
       {% for project in section_projects %}
-      <article class="pf-project{% if project.id == 'mixweaver' %} pf-project-featured{% endif %}{% unless project.image_path and project.image_path != '' %} pf-project-no-image{% endunless %}" id="{{ project.id }}" aria-labelledby="{{ project.id }}-title">
+      <article class="pf-project{% if project.id == 'mixweaver' %} pf-project-featured{% endif %}{% unless project.image_path and project.image_path != '' %}{% unless project.photos.size > 0 %} pf-project-no-image{% endunless %}{% endunless %}" id="{{ project.id }}" aria-labelledby="{{ project.id }}-title">
         <div class="pf-project-content">
           {% if project.category and project.category != '' %}<p class="pf-project-category">{{ project.category | escape }}</p>{% endif %}
           {% if project.period != blank or project.location != blank or project.distinction != blank %}
@@ -48,6 +48,13 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
           <h3 id="{{ project.id }}-title">{{ project.title }}</h3>
           {% if project.subtitle and project.subtitle != '' %}<p class="pf-project-subtitle">{{ project.subtitle }}</p>{% endif %}
           {% if project.summary and project.summary != '' %}<p class="pf-project-summary">{{ project.summary }}</p>{% endif %}
+          {% if project.photos.size > 0 %}
+          <div class="pf-performance-photos">
+            {% for photo in project.photos %}
+            <img src="{{ photo.path | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async">
+            {% endfor %}
+          </div>
+          {% endif %}
           {% if project.image_path and project.image_path != '' %}
           <figure class="pf-project-figure">
             <div class="pf-visual pf-source-visual">
