@@ -10,7 +10,7 @@ redirect_from:
 
 Hi! I'm Xuran Zhou (周煦然), an M.S. student in Computer Science at the University of California, San Diego.
 
-I am currently working in [Prof. Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/)'s group. I also collaborate with [Prof. Yujia Zheng](https://yjzheng.com/) at the University of Illinois Urbana-Champaign on causal representation learning and semantic alignment.
+I am currently working in [Prof. Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/)'s group. I also collaborate with [Prof. Yujia Zheng](https://yjzheng.com/) at the University of Illinois Urbana-Champaign on causal representation learning.
 
 My research interests include **natural language processing**, **trustworthy large language models**, and **music information retrieval**. I am also interested in **fully automated DJ systems**, especially automatic music mixing and DJ set generation.
 
