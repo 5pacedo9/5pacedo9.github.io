@@ -41,8 +41,8 @@ html[data-theme="dark"] .portfolio-page {
 .portfolio-page h1 { margin: 19px 0 23px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.875rem, 5.2vw, 4.25rem); line-height: 1.04; letter-spacing: -2.5px; font-weight: 400; }
 .portfolio-page h1 em { color: var(--pf-accent); font-weight: 400; }
 .pf-intro { max-width: 610px; color: var(--pf-muted); font-size: 1.375rem; line-height: 1.8; }
-.pf-hero-links { display: flex; flex-wrap: wrap; align-items: center; gap: 25px; margin-top: 27px; font-size: 1.25rem; font-weight: 600; }
-.portfolio-page .pf-primary { display: flex; align-items: center; gap: 29px; padding: 13px 18px; background: var(--pf-ink); color: var(--pf-base); border-radius: 3px; }
+.pf-hero-links { display: flex; flex-wrap: wrap; container-type: inline-size; gap: 10px min(2.5%, 14px); margin-top: 27px; font-weight: 600; }
+.portfolio-page .pf-primary { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: .6em 3%; font-size: clamp(.9375rem, 4.9cqi, 1.25rem); line-height: 1.4; text-align: center; background: var(--pf-ink); color: var(--pf-base); border-radius: 3px; }
 .portfolio-page .pf-primary:hover { background: var(--pf-accent); color: var(--pf-base); text-decoration: none; }
 .pf-identity { border-left: 1px solid var(--pf-line); padding-left: 28px; padding-bottom: 4px; font-size: 1.25rem; line-height: 1.9; color: var(--pf-muted); }
 .portfolio-page .pf-name { color: var(--pf-ink); font-size: 1.375rem; font-weight: 700; margin-bottom: 8px; }
@@ -97,7 +97,8 @@ html[data-theme="dark"] .portfolio-page {
   .portfolio-page h1 { font-size: 3.4375rem; letter-spacing: -2px; }
   .pf-identity { display: none; }
   .pf-intro { font-size: 1.25rem; }
-  .pf-work { margin-top: 35px; }
+  /* The fixed masthead can wrap beyond the site's 70px scroll offset. */
+  .pf-work { margin-top: 0; padding-top: 44px; }
   .pf-section-heading { gap: 12px; align-items: baseline; }
   .portfolio-page .pf-section-heading h2 { font-size: 1.875rem; }
   .pf-project { padding: 28px 0 32px; }
@@ -109,8 +110,13 @@ html[data-theme="dark"] .portfolio-page {
 }
 @media (max-width: 380px) {
   #main.portfolio-page { padding-left: 17px; padding-right: 17px; }
-  .portfolio-page h1 { font-size: 3rem; }
-  .pf-hero-links { gap: 10px; }
+  .portfolio-page h1 { font-size: min(14vw, 3rem); }
+  .portfolio-page .pf-primary { padding-inline: 2%; }
+}
+@media screen and (max-height: 700px) {
+  .pf-hero-copy { display: flex; flex-direction: column; }
+  .pf-hero-links { margin: 0 0 20px; }
+  .pf-intro { order: 1; }
 }
 @media print {
   .masthead, .page__footer, .pf-hero-links, .pf-topline { display: none !important; }

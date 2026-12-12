@@ -14,13 +14,15 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
   </div>
 
   <header class="pf-hero">
-    <div>
+    <div class="pf-hero-copy">
       <p class="pf-eyebrow">Research · Systems · Sound</p>
       <h1>Research &amp;<br><em>creative work.</em></h1>
       <p class="pf-intro">{{ portfolio.intro }}</p>
-      <div class="pf-hero-links">
-        <a class="pf-primary" href="#projects">Projects</a>
-      </div>
+      <nav class="pf-hero-links" aria-label="Portfolio sections">
+        {% for section in portfolio.sections %}
+        <a class="pf-primary" href="#{{ section.id | escape }}">{{ section.title | escape }}</a>
+        {% endfor %}
+      </nav>
     </div>
     <div class="pf-hero-side">
       <div class="pf-hero-photos">

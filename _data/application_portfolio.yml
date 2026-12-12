@@ -67,10 +67,10 @@ projects:
     subtitle: Intelligent DJ Set Generation System
     category: Software / Music system
     period: Dec. 2023 – Jun. 2024
-    location: Nanjing University of Posts and Telecommunications
+    location: Tongda College of Nanjing University of Posts and Telecommunications
     distinction: System development
     summary: "A DJ-set generation and music-library management system that builds playlists from user requirements and learned track attributes, bringing music analysis into the set-planning workflow."
-    contribution: "I developed the system, integrating a PyQt interface, a SQLite music database, audio-analysis models, and DJ set generation."
+    contribution: "I independently designed and implemented the system, integrating audio analysis, a SQLite music library, and a PyQt interface. I developed a graph-based sequencing algorithm that combines tempo, harmonic compatibility, genre relationships, and user preferences to generate DJ sets."
     tags: [Music software, Audio analysis]
     image_path: /images/portfolio/dj-system-thesis-fig5-11.png
     image_alt: "Software interface showing the music library, analysis controls, and Generate DJ Set button."
@@ -107,12 +107,12 @@ projects:
         width: 1920
         height: 1280
     materials:
-      - label: "Infinity Music Festival — 2025 Summer"
+      - label: "IMF 2025 Summer — Live DJ Performance (First-Person View)"
         url: "https://youtu.be/qblLB1C7zn4"
         description: "May 16–17, 2025 · Infinity Club, Southeast University"
         recommended_viewing: true
         viewing_focus: "Listen for how I build tension through heavy bass and the MC’s black-metal-style vocals, then introduce an unexpected contrast with Rick Astley’s “Never Gonna Give You Up.” In the second half, I shift to EDM trap, weaving in melodic bass and future bass to give the crowd a breather between heavier drops."
-      - label: "DJ Performance Compilation"
+      - label: "Selected Live DJ Performances — Heya & Xiangqi (2025)"
         url: "https://youtu.be/BNr0ZYLFC2s?si=vfTbwwBE9lTROvEa"
         description: "Highlights from the Heya Nanking Seventh Anniversary Party and the Xiangqi Speed & EDM Party."
         recommended_viewing: true
