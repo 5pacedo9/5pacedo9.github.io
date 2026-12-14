@@ -10,7 +10,7 @@ redirect_from:
 
 Hi! I'm Xuran Zhou (周煦然), an M.S. student in Computer Science at the University of California, San Diego.
 
-I am currently working in [Prof. Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/)'s group. I also collaborate with [Prof. Yujia Zheng](https://yjzheng.com/) at the University of Illinois Urbana-Champaign on causal representation learning.
+In [Prof. Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/)'s group, I study bias in large language models and develop automatic DJ systems. I also collaborate with [Prof. Yujia Zheng](https://yjzheng.com/) at the University of Illinois Urbana-Champaign on causal representation learning.
 
 My research interests include **natural language processing**, **trustworthy large language models**, and **music information retrieval**. I am also interested in **fully automated DJ systems**, especially automatic music mixing and DJ set generation.
 
@@ -48,48 +48,6 @@ Shuhao Zhang, **Xuran Zhou**, Han Guo, Pengtao Xie, and Yujia Zheng.
 **Xuran Zhou**, Xunyi Jiang, Churan Zhi, Junda Wu, and Julian McAuley.  
 *Proceedings of the International Society for Music Information Retrieval Conference (ISMIR)*, 2026. **Accepted.**  
 [Paper](https://drive.google.com/file/d/1AaciRYgY_9G7UyVaKr_Uq5cZ4sxyxWHH/view) · [Code](https://github.com/5pacedo9/MixWeaver) · [Poster](https://ismir2026program.ismir.net/poster_428.html#poster) · [Video](https://www.youtube.com/watch?v=jEbXhaBe8jw)
-
----
-
-## Research
-
-### How Causality Bridges the Semantic Gap (CausalBridge)
-
-*University of Illinois Urbana-Champaign (Remote) · Jun. 2026 – Present · Advisor: Prof. Yujia Zheng*
-
-I co-developed CausalBridge to infer names of unnamed observed and latent variables from numerical measurements. The framework combines causal discovery with structure-constrained semantic alignment, using a small set of known variable names as semantic anchors. I optimized variable embeddings under causal and statistical constraints and integrated them into open-weight LLMs through KV-prefix adapters and LoRA to generate variable names.
-
-We evaluated CausalBridge on **five questionnaires and three robotics scenarios**, with 20–90% of variable names masked. On vehicle CAN channels at 50% masking, without supplied graphs, it achieved **2.2× the strongest baseline's NRR@1**.
-
-### Tracing Biased Behaviors across LLM Training
-
-*University of California, San Diego · Oct. 2025 – Present · Advisor: Prof. Julian McAuley*
-
-I evaluated social bias across **780+ checkpoints** spanning pre-, mid-, and post-training, including **10 random seeds and 25 pretraining data recipes**. We found that bias emerges early in pretraining and remains broadly stable during later training, while data-mixture effects vary by bias type and benchmark.
-
-I also applied within- and cross-model activation patching across several model families. Our findings suggest that post-training largely preserves the locations and representations of bias while modestly changing stereotypical preferences.
-
-### MixWeaver: Stem-Aware Automatic DJ Transition Generation
-
-*University of California, San Diego · Oct. 2025 – Jul. 2026 · Advisor: Prof. Julian McAuley*
-
-I formulated automatic track-to-track DJ mixing as a constrained discrete optimization problem over stem-level gain curves. MixWeaver combines beat, tempo, key, and structure analysis with stem-specific transition candidates and genetic-algorithm search to generate controllable, musically coherent transitions. This work was accepted to ISMIR 2026.
-
-We evaluated **2,000+ transition pairs**, with ablation studies favoring the full design. In a blinded A/B listening study with **23 listeners**, MixWeaver was preferred over the baseline in **69.1% of judgments**.
-
-### Intro/Outro Generation for Electronic Music
-
-*University of California, San Diego · Oct. 2026 – Present · Advisor: Prof. Julian McAuley*
-
-I am investigating the generation of DJ-mixable intros for electronic music, targeting 16–32 bars with prominent drums, phrase-aligned entries, and seamless joins to the original track. Outro generation is planned as a follow-up.
-
-I am designing a self-supervised protocol that reconstructs cropped intros from the remaining audio, with artist-disjoint splits and beat, structure, and stem annotations. Evaluation will cover beat-grid continuity, tempo and key consistency, phrase structure, and audio quality, alongside a proposed listening study of seam quality and mixability.
-
-### Intelligent DJ Set Generation System
-
-*Nanjing University of Posts and Telecommunications · Dec. 2023 – Jun. 2024 · Advisor: Prof. Lijie Xu*
-
-I developed a DJ-set generation and music-library management system that produces playlists from user requirements and learned track attributes. The system combines a PyQt interface, a SQLite-backed music database, Essentia/TensorFlow models, and graph-based track relationships, reducing manual set planning from days to seconds.
 
 ---
 
