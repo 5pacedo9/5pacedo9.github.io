@@ -58,10 +58,10 @@ Shuhao Zhang, **Xuran Zhou**, Han Guo, Pengtao Xie, and Yujia Zheng.
 - **Software Engineer** · Jul. 2024 – Feb. 2025  
 - **Software Engineer Intern** · Oct. 2023 – Jun. 2024  
 
-I worked on infrastructure digitalization, CAD secondary development, BIM collaboration platforms, and engineering data visualization. My work included developing functions for EICAD and SSDP (Xuanjing), as well as front-end and back-end components for engineering collaboration systems.
+I developed CAD tools and BIM collaboration features for infrastructure projects.
 
-- **Underwater Terrain Analysis System:** I designed and implemented data-processing and visualization components using approximately 30 years of Yangzhou terrain data. The system compares terrain grids to estimate excavation and filling volumes and map deposition and erosion. Triangulated mesh modeling generates elevation cloud maps in approximately **20 seconds on average**.
-- **Plan and Profile View Generation in EICAD:** I contributed to drawing generation for road and geotechnical structures extending over **200 km**. My work included encapsulating ObjectARX functions, structuring CAD and geotechnical data, generating plan, profile, and strata views, and implementing configurable drawing frames.
+- **Underwater Terrain Analysis System** — Built tools to map erosion and sediment buildup using about 30 years of terrain data from Yangzhou.
+- **EICAD** — Helped automate plan and profile drawings for over 200 km of roads and geotechnical structures.
 
 ---
 
