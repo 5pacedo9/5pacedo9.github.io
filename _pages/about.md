@@ -42,7 +42,7 @@ Omar Yahia<sup>&#42;</sup>, **Xuran Zhou**<sup>&#42;</sup>, Aaryan Gupta<sup>&#4
 
 **[How Causality Bridges the Semantic Gap](https://arxiv.org/abs/2610.02594)**  
 Shuhao Zhang, **Xuran Zhou**, Han Guo, Pengtao Xie, and Yujia Zheng.  
-*arXiv preprint, arXiv:2610.02594*, 2026. *Submitted to ICLR 2027.*
+*arXiv preprint, arXiv:2610.02594*, 2026.
 
 **MixWeaver: Stem-Aware Automatic DJ Transition Generation via Structured Discrete Optimization**  
 **Xuran Zhou**, Xunyi Jiang, Churan Zhi, Junda Wu, and Julian McAuley.  
