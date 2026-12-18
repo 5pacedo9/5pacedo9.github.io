@@ -6,7 +6,9 @@
 {% when "google-universal" %}
   {% include /analytics-providers/google-universal.html %}
 {% when "google-analytics-4" %}
-  {% include /analytics-providers/google-analytics-4.html %}
+  {% if page.url == "/" or page.url == "/portfolio/" %}
+    {% include analytics-providers/google-analytics-4.html %}
+  {% endif %}
 {% when "custom" %}
   {% include /analytics-providers/custom.html %}
 {% endcase %}

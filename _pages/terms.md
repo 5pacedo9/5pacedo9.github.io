@@ -1,7 +1,7 @@
 ---
 permalink: /terms/
 title: "Terms and Privacy Policy"
-modified: 2016-06-06
+modified: 2026-12-19
 ---
 
 {% include base_path %}
@@ -36,4 +36,6 @@ If you wish to disable cookies, you may do so through your web browser options. 
 
 #### Google Analytics
 
-Google Analytics is a web analytics tool I use to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](http://www.google.com/analytics/learn/privacy.html).
+I use Google Analytics on the homepage and portfolio to measure page views and link clicks. Google may use first-party cookies to distinguish visits. I disable advertising features and skip loading Analytics when your browser sends a Global Privacy Control or Do Not Track signal.
+
+Read [how Google uses data from partner sites](https://policies.google.com/technologies/partner-sites) or use [Google’s Analytics opt-out add-on](https://tools.google.com/dlpage/gaoptout).
