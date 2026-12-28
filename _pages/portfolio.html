@@ -103,7 +103,7 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
           {% endif %}
           {% if project.tags.size > 0 %}<ul class="pf-tags" aria-label="Topics">{% for tag in project.tags %}<li>{{ tag }}</li>{% endfor %}</ul>{% endif %}
           {% endcapture %}
-          {% unless project.id == 'mixweaver' %}{{ project_details }}{% endunless %}
+          {% unless section_key == 'projects' %}{{ project_details }}{% endunless %}
           <div class="pf-materials" role="group" aria-label="{% if section_key == 'performance' %}Performance videos{% else %}Project materials{% endif %}">
             {% for material in project.materials %}
               {% if material.url and material.url != '' %}
@@ -134,7 +134,7 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
               {% endif %}
             {% endfor %}
           </div>
-          {% if project.id == 'mixweaver' %}{{ project_details }}{% endif %}
+          {% if section_key == 'projects' %}{{ project_details }}{% endif %}
           {% if project.audio_url and project.audio_url != '' %}
           <div class="pf-media"><audio controls preload="none" aria-label="{{ project.title | escape }} audio example" src="{% if project.audio_url contains '://' %}{{ project.audio_url | escape }}{% else %}{{ project.audio_url | relative_url | escape }}{% endif %}"></audio>{% if project.audio_caption %}<p>{{ project.audio_caption | escape }}</p>{% endif %}</div>
           {% endif %}
