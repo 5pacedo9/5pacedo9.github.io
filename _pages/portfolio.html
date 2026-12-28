@@ -57,6 +57,7 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
           {% unless project.title == section_title %}<h3 id="{{ project.id }}-title">{{ project.title }}</h3>{% endunless %}
           {% if project.subtitle and project.subtitle != '' %}<p class="pf-project-subtitle">{{ project.subtitle }}</p>{% endif %}
           {% if project.summary and project.summary != '' %}<p class="pf-project-summary">{{ project.summary }}</p>{% endif %}
+          {% capture project_details %}
           {% if project.contribution and project.contribution != '' %}
           <div class="pf-contribution">
             <h4>My contribution</h4>
@@ -101,6 +102,8 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
           </div>
           {% endif %}
           {% if project.tags.size > 0 %}<ul class="pf-tags" aria-label="Topics">{% for tag in project.tags %}<li>{{ tag }}</li>{% endfor %}</ul>{% endif %}
+          {% endcapture %}
+          {% unless project.id == 'mixweaver' %}{{ project_details }}{% endunless %}
           <div class="pf-materials" role="group" aria-label="{% if section_key == 'performance' %}Performance videos{% else %}Project materials{% endif %}">
             {% for material in project.materials %}
               {% if material.url and material.url != '' %}
@@ -131,6 +134,7 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
               {% endif %}
             {% endfor %}
           </div>
+          {% if project.id == 'mixweaver' %}{{ project_details }}{% endif %}
           {% if project.audio_url and project.audio_url != '' %}
           <div class="pf-media"><audio controls preload="none" aria-label="{{ project.title | escape }} audio example" src="{% if project.audio_url contains '://' %}{{ project.audio_url | escape }}{% else %}{{ project.audio_url | relative_url | escape }}{% endif %}"></audio>{% if project.audio_caption %}<p>{{ project.audio_caption | escape }}</p>{% endif %}</div>
           {% endif %}
