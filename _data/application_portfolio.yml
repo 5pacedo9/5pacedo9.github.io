@@ -22,7 +22,7 @@ projects:
     category: Research / Music system
     period: Oct. 2025 – Jul. 2026
     location: University of California, San Diego
-    distinction: ISMIR 2026 · Accepted
+    distinction: ISMIR 2026 · Conference paper
     summary: "How can an automatic DJ make transitions that are both musically coherent and controllable? MixWeaver treats track-to-track mixing as a constrained discrete optimization problem over stem-level gain curves."
     contribution: "I formulated the optimization problem, designed the stem-aware candidate space and scoring objective, and implemented the complete MixWeaver pipeline. I also designed and conducted the objective experiments and the subjective listening study."
     results:
@@ -112,11 +112,6 @@ projects:
         description: "May 16–17, 2025 · Infinity Music Festival · Southeast University, Nanjing, China"
         recommended_viewing: true
         viewing_focus: "Listen for how the MC and I play off each other, building tension through heavy bass, black-metal-style vocals, and live callouts. I then break the tension with an unexpected switch to Rick Astley’s “Never Gonna Give You Up.” In the second half, I shift to EDM trap, weaving in melodic bass and future bass to give the crowd a breather between heavier drops."
-      - label: "Selected Live DJ Performances — Heya & Xiangqi (2025)"
-        url: "https://youtu.be/BNr0ZYLFC2s?si=vfTbwwBE9lTROvEa"
-        description: "Highlights from the Heya Nanking Seventh Anniversary Party and the Xiangqi Speed & EDM Party."
-        recommended_viewing: true
-        viewing_focus: "Watch how I shape the energy of each set through track selection and live mixing, using faders, EQ, and effects to transition between tracks."
       - label: "IMF 2026 Winter — Live DJ Performance (First-Person View)"
         url: "https://www.youtube.com/watch?v=jd4tKWYB1Yw"
         description: "December 26, 2026 · Infinity Music Festival · Southeast University, Nanjing, China"
@@ -128,6 +123,9 @@ projects:
         description: "December 2026 · Infinity Music Festival"
         recommended_viewing: true
         viewing_focus: "Watch how I coordinate with the MC’s live vocals and callouts while transitioning between heavy bass music and EDM trap, using changes in musical intensity to engage the audience."
+      - label: "Selected Live DJ Performances — Heya & Xiangqi (2025)"
+        url: "https://youtu.be/BNr0ZYLFC2s?si=vfTbwwBE9lTROvEa"
+        description: "Highlights from the Heya Nanking Seventh Anniversary Party and the Xiangqi Speed & EDM Party."
       - label: "IMF 2025 Summer — Livestream Replay"
         url: "https://youtu.be/TiYUkUCxZlQ"
         description: "May 16–17, 2025 · Infinity Club, Southeast University"

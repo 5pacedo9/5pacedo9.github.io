@@ -46,7 +46,7 @@ Shuhao Zhang, **Xuran Zhou**, Han Guo, Pengtao Xie, and Yujia Zheng.
 
 **MixWeaver: Stem-Aware Automatic DJ Transition Generation via Structured Discrete Optimization**  
 **Xuran Zhou**, Xunyi Jiang, Churan Zhi, Junda Wu, and Julian McAuley.  
-*Proceedings of the International Society for Music Information Retrieval Conference (ISMIR)*, 2026. **Accepted.**  
+*Proceedings of the International Society for Music Information Retrieval Conference (ISMIR)*, 2026. **Conference paper.**  
 [Paper](https://drive.google.com/file/d/1AaciRYgY_9G7UyVaKr_Uq5cZ4sxyxWHH/view) · [Code](https://github.com/5pacedo9/MixWeaver) · [Poster](https://ismir2026program.ismir.net/poster_428.html#poster) · [Video](https://www.youtube.com/watch?v=jEbXhaBe8jw)
 
 ---
