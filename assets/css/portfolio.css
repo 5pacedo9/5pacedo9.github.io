@@ -171,7 +171,12 @@ html[data-theme="dark"] .portfolio-page {
   background: #131413;
 }
 .pf-video-cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
-/* The IMF 2025 thumbnail has a clipped first line. Retain the original MC credit below it. */
+/* Match the clipped IMF 2025 heading to the MC lettering in the original thumbnail. */
+@font-face {
+  font-family: "IMF Cover";
+  src: url("../fonts/imf-cover.woff") format("woff");
+  font-display: swap;
+}
 .pf-cover-title + img { object-position: center 32%; transition: none; }
 .pf-cover-title {
   position: absolute;
@@ -181,11 +186,11 @@ html[data-theme="dark"] .portfolio-page {
   display: grid;
   place-items: center;
   background: linear-gradient(#1c1a29, #15141e);
-  color: #ffec58;
-  font: 900 5.2cqw/1 "Arial Black", Arial, sans-serif;
+  color: #ffec51;
+  font: 400 5.35cqw/1 "IMF Cover", Arial, sans-serif;
   white-space: pre;
-  letter-spacing: .025em;
-  text-shadow: 0 .06em .08em #000;
+  -webkit-text-stroke: .17em #030207;
+  paint-order: stroke fill;
 }
 .pf-video-cover::before, .pf-video-cover::after {
   content: "";
