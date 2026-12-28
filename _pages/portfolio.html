@@ -109,6 +109,7 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
                 <div class="pf-material-entry">
                   {% if material.cover_path %}
                   <div class="pf-video-cover" aria-hidden="true">
+                    {% if material.cover_title %}<span class="pf-cover-title">{{ material.cover_title | escape }}</span>{% endif %}
                     <img src="{{ material.cover_path | relative_url | escape }}" alt="" loading="lazy" decoding="async">
                   </div>
                   {% endif %}
