@@ -109,25 +109,30 @@ projects:
     materials:
       - label: "IMF 2025 Summer — Live DJ Performance (First-Person View)"
         url: "https://youtu.be/qblLB1C7zn4"
+        cover_path: /images/portfolio/imf-2025-summer.webp
         description: "May 16–17, 2025 · Infinity Music Festival · Southeast University, Nanjing, China"
         recommended_viewing: true
         viewing_focus: "Listen for how the MC and I play off each other, building tension through heavy bass, black-metal-style vocals, and live callouts. I then break the tension with an unexpected switch to Rick Astley’s “Never Gonna Give You Up.” In the second half, I shift to EDM trap, weaving in melodic bass and future bass to give the crowd a breather between heavier drops."
       - label: "IMF 2026 Winter — Live DJ Performance (First-Person View)"
         url: "https://www.youtube.com/watch?v=jd4tKWYB1Yw"
+        cover_path: /images/portfolio/imf-2026-winter.webp
         description: "December 26, 2026 · Infinity Music Festival · Southeast University, Nanjing, China"
         performance_note: "In addition to performing my own DJ set, I served as a guest MC during another DJ’s set, encouraging audience participation through live callouts, sing-alongs, and countdowns before drops."
         recommended_viewing: true
         viewing_focus: "Watch how I use EQ, effects, and layered transitions to sustain the driving rhythms of acid and hard techno, building and releasing tension throughout the set."
       - label: "IMF 2026 Winter — Afterparty"
         url: "https://www.youtube.com/watch?v=jEKNtVqMiAA"
+        cover_path: /images/portfolio/imf-2026-afterparty.webp
         description: "December 26, 2026 · Infinity Music Festival · Rave Club, Nanjing, China"
         recommended_viewing: true
         viewing_focus: "Watch how I coordinate with the MC’s live vocals and callouts while transitioning between heavy bass music and EDM trap, using changes in musical intensity to engage the audience."
       - label: "Selected Live DJ Performances — Heya & Xiangqi (2025)"
         url: "https://youtu.be/BNr0ZYLFC2s?si=vfTbwwBE9lTROvEa"
+        cover_path: /images/portfolio/heya-xiangqi-2025.webp
         description: "Highlights from the Heya Nanking Seventh Anniversary Party and the Xiangqi Speed & EDM Party."
       - label: "IMF 2025 Summer — Livestream Replay"
         url: "https://youtu.be/TiYUkUCxZlQ"
+        cover_path: /images/portfolio/imf-2025-replay.webp
         description: "May 16–17, 2025 · Infinity Club, Southeast University"
     audio_url: ""
     video_url: ""

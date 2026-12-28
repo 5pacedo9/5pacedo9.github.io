@@ -101,17 +101,30 @@ description: "Selected research, music systems, and creative work by Xuran Zhou.
           </div>
           {% endif %}
           {% if project.tags.size > 0 %}<ul class="pf-tags" aria-label="Topics">{% for tag in project.tags %}<li>{{ tag }}</li>{% endfor %}</ul>{% endif %}
-          <div class="pf-materials" aria-label="Project materials">
+          <div class="pf-materials" role="group" aria-label="{% if section_key == 'performance' %}Performance videos{% else %}Project materials{% endif %}">
             {% for material in project.materials %}
               {% if material.url and material.url != '' %}
-              {% if material.description and material.description != '' %}<div class="pf-material-entry">{% endif %}
-              <a href="{% if material.url contains '://' %}{{ material.url | escape }}{% else %}{{ material.url | relative_url | escape }}{% endif %}"{% if material.url contains '://' %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ material.label | escape }}</a>
-              {% if material.description and material.description != '' %}
-                <p class="pf-material-description">{{ material.description | escape }}</p>
-                {% if material.performance_note and material.performance_note != '' %}<p class="pf-material-description">{{ material.performance_note | escape }}</p>{% endif %}
-                {% if material.recommended_viewing %}<p class="pf-material-description pf-material-recommendation"><strong>Recommended viewing</strong><br>{{ material.viewing_focus | escape }}</p>{% endif %}
-              </div>
-              {% endif %}
+                {% capture material_link %}<a href="{% if material.url contains '://' %}{{ material.url | escape }}{% else %}{{ material.url | relative_url | escape }}{% endif %}"{% if material.url contains '://' %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ material.label | escape }}</a>{% endcapture %}
+                {% if section_key == 'performance' %}
+                <div class="pf-material-entry">
+                  {% if material.cover_path %}
+                  <div class="pf-video-cover" aria-hidden="true">
+                    <img src="{{ material.cover_path | relative_url | escape }}" alt="" loading="lazy" decoding="async">
+                  </div>
+                  {% endif %}
+                  <div class="pf-video-copy">
+                    <h3 class="pf-video-title">
+                      {{ material_link }}
+                      {% if material.recommended_viewing %}<span class="pf-video-badge">Recommended viewing</span>{% endif %}
+                    </h3>
+                    {% if material.description %}<p class="pf-video-meta">{{ material.description | escape | replace: ' · ', '&nbsp;· ' }}</p>{% endif %}
+                    {% if material.performance_note %}<p>{{ material.performance_note | escape }}</p>{% endif %}
+                    {% if material.recommended_viewing and material.viewing_focus %}<p>{{ material.viewing_focus | escape }}</p>{% endif %}
+                  </div>
+                </div>
+                {% else %}
+                  {{ material_link }}
+                {% endif %}
               {% elsif page.portfolio_template %}
               <span class="pf-pending">{{ material.label }} <small>To add</small></span>
               {% endif %}
