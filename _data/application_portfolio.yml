@@ -145,3 +145,10 @@ projects:
     materials:
       - label: "Listen on SoundCloud"
         url: "https://soundcloud.com/5pacedo9-xr/imf-8-0-5pacedo9-dj-set"
+
+  - id: imf-2026-winter-dj-set
+    section: dj-sets
+    title: "IMF 2026 Winter — DJ Set"
+    materials:
+      - label: "Listen on SoundCloud"
+        url: "https://soundcloud.com/5pacedo9-xr/imf-2026-winter-5pacedo9"
